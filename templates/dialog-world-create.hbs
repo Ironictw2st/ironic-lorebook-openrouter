@@ -1,0 +1,30 @@
+<form class="ilb-form">
+  <div class="form-group">
+    <label>{{localize "LOREBOOK.WorldName"}}</label>
+    <input type="text" name="name" value="{{name}}" placeholder="New World" autocomplete="off"/>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "LOREBOOK.WorldIcon"}}</label>
+    <div class="form-fields flexrow">
+      <input type="text" name="icon" value="{{icon}}" placeholder="icons/svg/book.svg" autocomplete="off"/>
+      <a class="ilb-file-picker" data-action="pick-icon" title="{{localize 'BrowseFiles'}}">
+        <i class="fas fa-folder-open"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "LOREBOOK.WorldDescription"}}</label>
+    <textarea name="description" rows="6" placeholder="{{localize 'LOREBOOK.WorldDescriptionPH'}}">{{description}}</textarea>
+  </div>
+
+  <footer class="sheet-footer flexrow">
+    <button type="button" class="button" data-action="save">
+      <i class="fas fa-save"></i> {{#if isEdit}}{{localize "Save"}}{{else}}{{localize "Create"}}{{/if}}
+    </button>
+    <button type="button" class="button" data-action="cancel">
+      <i class="fas fa-times"></i> {{localize "Cancel"}}
+    </button>
+  </footer>
+</form>

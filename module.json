@@ -1,0 +1,61 @@
+{
+  "id": "ironic-lorebook-openrouter",
+  "title": "Ironic's Lorebook with OpenRouter",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "12"
+  },
+  "authors": [
+    {
+      "name": "Ironic",
+      "discord": "ironic._.",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "esmodules": [
+    "scripts/settings.js",
+    "scripts/ironic-lorebook.js"
+  ],
+  "styles": [
+    "styles/lorebook.css"
+  ],
+  "templates": [
+    "templates/lorebook.hbs",
+    "templates/lorebook-app.hbs",
+    "templates/dialog-world-create.hbs",
+    "templates/lorebook-settings-modules.hbs"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "description": "A comprehensive lorebook system for Foundry VTT featuring user uploads and AI-generated content through OpenRouter API integration. Create, organize, and manage world lore with text and images.",
+  "url": "https://github.com/yourusername/ironic-lorebook-openrouter",
+  "manifest": "https://raw.githubusercontent.com/yourusername/ironic-lorebook-openrouter/main/module.json",
+  "download": "https://github.com/yourusername/ironic-lorebook-openrouter/releases/latest/download/module.zip",
+  "socket": true,
+  "relationships": {
+    "requires": [],
+    "conflicts": []
+  },
+  "packs": [
+    {
+      "name": "lorebook-entries",
+      "label": "Lorebook Entries",
+      "path": "packs/lorebook-entries",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ]
+}

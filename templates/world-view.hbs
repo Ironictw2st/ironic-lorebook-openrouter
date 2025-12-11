@@ -1,0 +1,70 @@
+<div class="ilb-world-view-container">
+  <!-- Header with world info -->
+  <header class="ilb-wv-header">
+    <div class="ilb-wv-title-row">
+      <div class="ilb-wv-title">
+        <h1>{{world.name}}</h1>
+      </div>
+      <div class="ilb-wv-icon">
+        <img src="{{world.icon}}" alt="{{world.name}}" />
+      </div>
+    </div>
+    
+    <!-- Action buttons -->
+    <div class="ilb-wv-actions">
+      <button type="button" class="ilb-btn-back" data-action="back-to-list">
+        <i class="fas fa-arrow-left"></i> Back to Worlds
+      </button>
+      {{#if isGM}}
+        <button type="button" class="ilb-btn-edit" data-action="edit-world">
+          <i class="fas fa-edit"></i> Edit World
+        </button>
+      {{/if}}
+    </div>
+  </header>
+
+  <!-- Main content area -->
+  <div class="ilb-wv-content">
+    <!-- Description section -->
+    <section class="ilb-wv-description">
+      <div class="ilb-wv-description-text">
+        {{world.description}}
+      </div>
+    </section>
+
+    <!-- Section buttons -->
+    <div class="ilb-wv-sections">
+      <button type="button" class="ilb-section-btn" data-action="open-maps">
+        <div class="ilb-section-icon">
+          <i class="fas fa-map"></i>
+        </div>
+        <div class="ilb-section-label">Maps</div>
+        <div class="ilb-section-count">{{sections.maps.count}}</div>
+      </button>
+
+      <button type="button" class="ilb-section-btn" data-action="open-kingdoms">
+        <div class="ilb-section-icon">
+          <i class="fas fa-crown"></i>
+        </div>
+        <div class="ilb-section-label">Kingdoms</div>
+        <div class="ilb-section-count">{{sections.kingdoms.count}}</div>
+      </button>
+
+      <button type="button" class="ilb-section-btn" data-action="open-regions">
+        <div class="ilb-section-icon">
+          <i class="fas fa-mountain"></i>
+        </div>
+        <div class="ilb-section-label">Regions/Locations</div>
+        <div class="ilb-section-count">{{sections.regions.count}}</div>
+      </button>
+
+      <button type="button" class="ilb-section-btn" data-action="open-characters">
+        <div class="ilb-section-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <div class="ilb-section-label">Characters</div>
+        <div class="ilb-section-count">{{sections.characters.count}}</div>
+      </button>
+    </div>
+  </div>
+</div>

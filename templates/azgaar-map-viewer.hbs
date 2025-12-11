@@ -1,0 +1,34 @@
+<!-- templates/azgaar-map-viewer.hbs -->
+<div class="azgaar-map-viewer">
+  <div class="map-container">
+    <canvas id="azgaar-map-canvas"></canvas>
+  </div>
+  
+  <div class="map-sidebar">
+    <h3>{{mapName}}</h3>
+    
+    <div class="kingdoms-section">
+      <h4>Kingdoms</h4>
+      <ul class="kingdom-list">
+        {{#each kingdoms}}
+        <li class="kingdom-item" style="border-left: 4px solid {{color}}">
+          {{name}}
+        </li>
+        {{/each}}
+      </ul>
+    </div>
+    
+    <div class="cities-section">
+      <h4>Major Cities</h4>
+      <ul class="city-list">
+        {{#each cities}}
+        <li class="city-item" data-city-id="{{id}}">
+          {{#if isCapital}}<i class="fas fa-crown"></i>{{else}}<i class="fas fa-city"></i>{{/if}}
+          {{name}}
+          <span class="population">({{population}})</span>
+        </li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+</div>

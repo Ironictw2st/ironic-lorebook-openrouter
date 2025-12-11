@@ -1,0 +1,70 @@
+{
+  "LOREBOOK": {
+    "Title": "Lorebook",
+    "Description": "Organize your worlds, kingdoms, and lore entries.",
+    "Empty": "Create your first World to begin. You’ll be able to add Kingdoms, maps, and more.",
+    "Worlds": "Worlds",
+    "CreateWorld": "Create World",
+    "WorldCreated": "World '{name}' created.",
+    "WorldName": "World Name",
+    "WorldDescription": "Description",
+    "WorldIcon": "Icon Path or URL",
+    "Create": "Create",
+    "Cancel": "Cancel",
+    "NoWorlds": "No worlds yet. Create your first world to get started.",
+    "Edit": "Edit",
+    "Delete": "Delete",
+    "EditWorld": "Edit World",
+    "DeleteConfirmTitle": "Delete World?",
+    "DeleteConfirmBody": "Are you sure you want to delete <b>{name}</b>? This cannot be undone.",
+    "WorldDeleted": "World deleted: {name}",
+    "WorldUpdated": "World updated: {name}",
+    "Settings": {
+      "Section": "Lorebook (OpenRouter)",
+      "ApiKey": "OpenRouter API Key (GM-only)",
+      "ApiKeyHint": "Stored as a world setting. For true secrecy, use a server proxy.",
+      "Model": "Default Model",
+      "ModelHint": "e.g. openai/gpt-4.1-mini, meta-llama/llama-3.1-70b-instruct",
+      "Open": "Open Lorebook",
+      "PlayersCanOpen": "Allow players to open Lorebook",
+      "PlayersCanOpenHint": "If enabled, non-GM users will see the sidebar button."
+    },
+    "Provider": {
+      "Notes": "Configure your model provider in Settings → Module Settings → Ironic Lorebook.",
+      "Choose": "Choose a provider (OpenRouter, OpenAI, Gemini, Claude).",
+      "ApiKey": "Enter your API key (stored per-world).",
+      "Model": "Set the model identifier.",
+      "LoadModels": "Load Models",
+      "Provider": "Provider",
+      "SelectModel": "Select Model",
+      "Save": "Save",
+      "Cancel": "Cancel"
+    },
+    "Dialogs": {
+      "CreateWorld": {
+        "Header": "Create World",
+        "NameLabel": "World Name",
+        "DescriptionLabel": "Description",
+        "IconLabel": "Icon",
+        "CreateButton": "Create",
+        "CancelButton": "Cancel"
+      }
+    },
+    "Notifications": {
+      "Saved": "Settings saved. Reload skipped.",
+      "ReloadPromptTitle": "Reload Foundry?",
+      "ReloadPromptText": "Your settings were saved. Reload Foundry now to apply everything?",
+      "Failed": "Save failed: {error}",
+      "LoadModels": "Loading models…",
+      "ModelsLoaded": "Loaded {count} models.",
+      "LoadFailed": "Failed to load models: {error}"
+    },
+    "UI": {
+      "OpenSettings": "Open Settings",
+      "LorebookHeader": "Lorebook Worlds",
+      "Discovery": "Discovery",
+      "Provider": "Provider",
+      "Model": "Model"
+    }
+  }
+}

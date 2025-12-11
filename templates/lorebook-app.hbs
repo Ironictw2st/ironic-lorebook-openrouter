@@ -1,0 +1,62 @@
+<div class="ilb-container">
+  <header class="ilb-header">
+    <h1>{{localize "LOREBOOK.Title"}}</h1>
+    {{#if isGM}}
+      <div class="ilb-controls">
+        <button type="button" class="ilb-btn-create" data-action="create-world">
+          <i class="fas fa-plus"></i> {{localize "LOREBOOK.CreateWorld"}}
+        </button>
+      </div>
+    {{/if}}
+  </header>
+
+  <div class="ilb-content">
+    {{#if hasWorlds}}
+      <div class="ilb-worlds-wrapper">
+        <div class="ilb-worlds-scroll">
+          <div class="ilb-worlds-grid">
+            {{#each worlds}}
+              <article class="ilb-world-card" data-world-id="{{this.id}}" data-action="open-world">
+                <div class="ilb-world-icon">
+                  <img src="{{this.icon}}" alt="{{this.name}}" />
+                </div>
+                <div class="ilb-world-info">
+                  <h3>{{this.name}}</h3>
+                  <p class="ilb-world-description">{{this.description}}</p>
+                </div>
+                {{#if ../isGM}}
+                  <footer class="ilb-world-actions">
+                    <button type="button" 
+                            class="ilb-btn-edit" 
+                            data-world-id="{{this.id}}" 
+                            data-action="edit-world"
+                            title="{{localize 'LOREBOOK.EditWorld'}}">
+                      <i class="fas fa-edit"></i>
+                    </button>
+                    <button type="button" 
+                            class="ilb-btn-delete" 
+                            data-world-id="{{this.id}}" 
+                            data-action="delete-world"
+                            title="{{localize 'LOREBOOK.DeleteWorld'}}">
+                      <i class="fas fa-trash"></i>
+                    </button>
+                  </footer>
+                {{/if}}
+              </article>
+            {{/each}}
+          </div>
+        </div>
+      </div>
+    {{else}}
+      <div class="ilb-empty-state">
+        <i class="fas fa-book-open"></i>
+        <p>{{localize "LOREBOOK.NoWorlds"}}</p>
+        {{#if isGM}}
+          <button type="button" class="ilb-btn-create" data-action="create-world">
+            <i class="fas fa-plus"></i> {{localize "LOREBOOK.CreateFirst"}}
+          </button>
+        {{/if}}
+      </div>
+    {{/if}}
+  </div>
+</div>
